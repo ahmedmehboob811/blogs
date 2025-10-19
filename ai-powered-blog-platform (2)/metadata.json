@@ -1,0 +1,5 @@
+
+{
+  "name": "AI-Powered Blog Platform",
+  "description": "A modern blog platform featuring a markdown editor for writing posts, AI-powered summaries using the Gemini API, and a clean, searchable interface. Authentication is handled by Clerk and data is managed with Supabase."
+}
